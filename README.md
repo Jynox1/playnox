@@ -1,36 +1,34 @@
-# Playnox Arcade
+# Playnox
 
-Portal de minijuegos gratis que se ejecutan directamente en el navegador.
+**Playnox** es un portal de juegos gratuitos para navegador. El catálogo se obtiene directamente del feed de **GameMonetize**; no incluye minijuegos locales creados dentro del proyecto.
 
-## Incluye
-- Snake
-- Pong
-- Bloques (Tetris sencillo)
-- 2048
-- Buscaminas
-- Memoria
-- Arkanoid
-- Flappy
-- Click Mania
-- Reflejos
-- Tres en raya
-- Atrapa al topo
+## Características
 
-## Ejecutar
-No requiere instalación ni servidor:
-1. Descarga o clona este repositorio.
-2. Abre `index.html` en Chrome, Firefox o Edge.
+- Catálogo dinámico de GameMonetize.
+- Búsqueda por nombre y descripción.
+- Filtros por categorías: multijugador, acción, carreras, deportes, puzzle y casuales.
+- Juegos integrados en una ventana dentro de la página.
+- Opción de pantalla completa.
+- Diseño adaptable a computadores, tabletas y móviles.
+- No requiere instalar aplicaciones.
 
-## Publicar gratis con GitHub Pages
-1. Sube estos archivos a un repositorio de GitHub.
-2. Entra en **Settings → Pages**.
-3. En **Build and deployment**, elige **Deploy from a branch**.
-4. Selecciona `main` y la carpeta `/ (root)`, guarda.
-5. GitHub publicará tu web en `https://TU-USUARIO.github.io/NOMBRE-DEL-REPOSITORIO/`.
+## Archivos principales
 
-## Personalización
-- Cambia el nombre, colores y textos en `index.html` y `style.css`.
-- Los juegos y sus categorías están registrados en `games.js`.
-- La lógica de cada juego está en `games.js` (archivo `games.js` del proyecto).
+- `index.html`: estructura de la página.
+- `style.css`: diseño visual y adaptación a pantallas.
+- `app.js`: carga del catálogo GameMonetize, filtros y reproductor.
 
-Todos los minijuegos de esta primera versión son locales: no tienen multijugador online, cuentas ni tabla de clasificación compartida.
+## Publicar con GitHub Pages
+
+1. Abre **Settings → Pages** en este repositorio.
+2. En **Build and deployment**, selecciona **Deploy from a branch**.
+3. Selecciona la rama `main` y la carpeta `/(root)`.
+4. Guarda los cambios y espera a que GitHub publique el sitio.
+
+## Catálogo GameMonetize
+
+La página consulta el feed público de GameMonetize desde el navegador. La disponibilidad de juegos, miniaturas y enlaces depende del servicio externo y de sus condiciones. Algunos juegos pueden aplicar restricciones de inserción o no permitir pantalla completa.
+
+---
+
+© 2026 Playnox.
