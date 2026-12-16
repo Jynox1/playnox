@@ -2,29 +2,72 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Playnox: juegos gratis para jugar directamente en tu navegador.">
-<title>Playnox — Arcade online</title>
+<meta name="theme-color" content="#080b12">
+<meta name="description" content="Playnox: juega gratis en tu navegador. Multijugador, arcade, casuales y clásicos.">
+<title>Playnox — Tu portal de juegos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="top">
-  <a class="brand" href="#"><span class="logo">P</span> playnox<span class="dot">.</span></a>
-  <div class="search"><span>⌕</span><input id="search" placeholder="Buscar juegos..." aria-label="Buscar juegos"></div>
-  <span class="free">100% GRATIS</span>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">P</span><span>playnox<span class="brand-dot">.</span></span></a>
+  <nav class="main-nav"><a href="#catalogo">Juegos</a><a href="#multijugador">Multijugador</a><a href="#propios">Playnox Originals</a></nav>
+  <label class="searchbox"><span>⌕</span><input id="search" placeholder="Buscar un juego..." aria-label="Buscar un juego"></label>
+  <a class="top-cta" href="#catalogo">JUGAR AHORA <span>↗</span></a>
 </header>
+
+<main>
 <section class="hero">
-  <div class="hero-copy"><p class="eyebrow">TU ARCADE, SIEMPRE ABIERTO</p><h1>Juega. Explora.<br><em>Vuelve a jugar.</em></h1>
-  <p>Una colección de juegos rápidos y divertidos. Sin descargas, sin instalaciones: juega aquí mismo.</p>
-  <a class="cta" href="#games">EXPLORAR JUEGOS <b>↓</b></a></div>
-  <div class="hero-art"><div class="orb"></div><div class="tile t1">🎮</div><div class="tile t2">🕹️</div><div class="tile t3">👾</div><div class="tile t4">⭐</div><div class="hero-label">PRESS START<br><strong>PLAYNOX ARCADE</strong></div></div>
+  <div class="hero-content">
+    <div class="live-pill"><i></i> TU ARCADE ONLINE</div>
+    <h1>El próximo juego<br>que te <span>engancha.</span></h1>
+    <p>Entra, juega y comparte. Descubre juegos multijugador, partidas rápidas y clásicos para disfrutar desde tu navegador.</p>
+    <div class="hero-actions"><a class="btn-primary" href="#catalogo">EXPLORAR JUEGOS <b>↘</b></a><a class="btn-ghost" href="#multijugador">JUGAR CON AMIGOS</a></div>
+    <div class="hero-stats"><div><strong>12+</strong><small>JUEGOS PROPIOS</small></div><div><strong>ONLINE</strong><small>JUEGOS EXTERNOS</small></div><div><strong>0</strong><small>DESCARGAS</small></div></div>
+  </div>
+  <div class="hero-visual" aria-label="Ilustración arcade">
+    <div class="visual-glow"></div><div class="arcade-screen"><div class="screen-top"><span>PLAYNOX ARCADE</span><span>● LIVE</span></div><div class="pixel-title">INSERT<br><em>FUN</em></div><div class="pixel-stars">✦　✧　✦</div><div class="screen-bottom">PRESS START TO PLAY</div></div>
+    <div class="float-chip chip-one">🎮 <b>PLAY</b></div><div class="float-chip chip-two">⚡ MULTIPLAYER</div><div class="float-chip chip-three">👾 ARCADE</div>
+  </div>
 </section>
-<main id="games">
-  <div class="section-head"><div><p class="eyebrow">CATÁLOGO</p><h2>Elige tu próximo juego</h2></div><span id="count">12 JUEGOS</span></div>
-  <nav class="filters" id="filters"><button class="active" data-cat="Todos">Todos</button><button data-cat="Arcade">Arcade</button><button data-cat="Puzzle">Puzzle</button><button data-cat="Clásicos">Clásicos</button><button data-cat="Habilidad">Habilidad</button></nav>
-  <div class="grid" id="grid"></div>
+
+<section class="quick-links">
+  <a href="#multijugador"><span class="quick-icon">🌐</span><span><b>Multijugador</b><small>Juega con tus amigos</small></span><i>↗</i></a>
+  <a href="#catalogo"><span class="quick-icon">🕹️</span><span><b>Arcade</b><small>Acción y reflejos</small></span><i>↗</i></a>
+  <a href="#catalogo"><span class="quick-icon">🧩</span><span><b>Casuales</b><small>Relájate un rato</small></span><i>↗</i></a>
+  <a href="#propios"><span class="quick-icon">⭐</span><span><b>Juegos propios</b><small>Hechos para Playnox</small></span><i>↗</i></a>
+</section>
+
+<section class="section" id="multijugador">
+  <div class="section-heading"><div><span class="eyebrow">CONÉCTATE Y COMPITE</span><h2>La diversión es mejor <span>en equipo.</span></h2><p>Salas, partidas online y juegos para retar a tus amigos.</p></div><a class="text-link" href="#catalogo">VER TODOS LOS JUEGOS ↗</a></div>
+  <div class="party-grid" id="party-grid"></div>
+</section>
+
+<section class="section catalog-section" id="catalogo">
+  <div class="section-heading"><div><span class="eyebrow">DESCUBRE TU SIGUIENTE VICIO</span><h2>Explora el catálogo</h2><p>Juegos propios y experiencias de plataformas de navegador.</p></div><span class="catalog-count" id="count">0 JUEGOS</span></div>
+  <div class="filters" id="filters">
+    <button class="active" data-cat="Todos">Todos</button><button data-cat="Multijugador">Multijugador</button><button data-cat="Arcade">Arcade</button><button data-cat="Casuales">Casuales</button><button data-cat="Puzzle">Puzzle</button><button data-cat="Propios">Playnox Originals</button>
+  </div>
+  <div class="game-grid" id="grid"></div>
+  <div class="empty-state" id="empty" hidden>No encontramos juegos con esa búsqueda. Prueba con otro nombre.</div>
+</section>
+
+<section class="feature-banner">
+  <div><span class="eyebrow">UNA ARCADE, MUCHAS AVENTURAS</span><h2>¿No sabes a qué jugar?<br><span>Empieza por Arcadia.</span></h2><p>Explora cientos de juegos de navegador en una plataforma externa y vuelve a Playnox cuando quieras descubrir más.</p><a class="btn-primary" href="https://arcadiagames.app/games" target="_blank" rel="noopener noreferrer">EXPLORAR ARCADIA ↗</a></div>
+  <div class="banner-art"><div class="banner-orbit orbit-a"></div><div class="banner-orbit orbit-b"></div><div class="banner-emoji">👾</div><div class="banner-label">942+<small>JUEGOS EN ARCADIA*</small></div></div>
+  <small class="banner-note">*Catálogo anunciado por Arcadia Games; abre en su plataforma.</small>
+</section>
+
+<section class="section originals" id="propios">
+  <div class="section-heading"><div><span class="eyebrow">EXCLUSIVOS DE LA CASA</span><h2>Playnox <span>Originals</span></h2><p>Minijuegos que se ejecutan directamente dentro de esta página.</p></div><span class="original-badge">HECHOS PARA JUGAR</span></div>
+  <div class="original-strip"><div class="original-symbol">⌁</div><div><b>Tu partida empieza aquí.</b><p>Snake, 2048, Memoria, Bloques y más. Sin instalar nada.</p></div><a href="#catalogo" class="text-link">VER JUEGOS ↗</a></div>
+</section>
 </main>
-<section class="about"><div><p class="eyebrow">HECHO PARA DIVERTIRSE</p><h2>Un mundo de juegos<br>en una sola página.</h2></div><p>Playnox reúne minijuegos ligeros que funcionan en computadores y móviles. Elige uno, juega y rompe tu récord.</p></section>
-<footer><a class="brand" href="#"><span class="logo">P</span> playnox<span class="dot">.</span></a><span>© 2026 Playnox Arcade · Hecho para jugar</span></footer>
-<div class="modal" id="modal" aria-hidden="true"><div class="game-panel"><div class="game-top"><div><span class="eyebrow">PLAYNOX ARCADE</span><h2 id="game-title">Juego</h2></div><button id="close" class="close" aria-label="Cerrar">✕</button></div><div id="game-area"></div><p class="tip" id="tip"></p></div></div>
+
+<footer><a class="brand" href="#"><span class="brand-mark">P</span><span>playnox<span class="brand-dot">.</span></span></a><span>© 2026 Playnox · Juega a tu manera.</span><div><a href="#catalogo">Catálogo</a><a href="#multijugador">Comunidad</a></div></footer>
+
+<div class="modal" id="modal" aria-hidden="true"><div class="game-panel"><div class="game-top"><div><span class="eyebrow">PLAYNOX ORIGINALS</span><h2 id="game-title">Juego</h2></div><button id="close" class="close" aria-label="Cerrar">✕</button></div><div id="game-area"></div><p class="tip" id="tip"></p></div></div>
 <script src="games.js"></script><script src="app.js"></script>
 </body></html>
