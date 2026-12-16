@@ -31,7 +31,7 @@ function render(){
  const shown=items.slice(0,visibleCount);grid.innerHTML='';shown.forEach(g=>grid.append(gameCard(g,!!g.local)));
  $('#count').textContent=items.length+' JUEGOS';
  $('#empty').hidden=items.length!==0;
- $('#load-more').hidden=shown.length>=items.length;
+ $('#load-more').hidden=shown.length>=items.length&&feedDone;
  $('#load-more').textContent='CARGAR MÁS JUEGOS  ＋';
  $('#catalog-status').textContent=feed.length?feed.length+' juegos de GameMonetize cargados · '+items.length+' resultados para este filtro.':'Cargando juegos de GameMonetize…';
  partyGrid.innerHTML='';
