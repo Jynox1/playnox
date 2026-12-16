@@ -23,9 +23,9 @@
   <div class="hero-content">
     <div class="live-pill"><i></i> TU ARCADE ONLINE</div>
     <h1>El próximo juego<br>que te <span>engancha.</span></h1>
-    <p>Entra, juega y comparte. Descubre juegos multijugador, partidas rápidas y clásicos para disfrutar desde tu navegador.</p>
+    <p>Miles de experiencias para descubrir: acción, carreras, deportes, puzzles y juegos multijugador. Encuentra tu próxima partida.</p>
     <div class="hero-actions"><a class="btn-primary" href="#catalogo">EXPLORAR JUEGOS <b>↘</b></a><a class="btn-ghost" href="#multijugador">JUGAR CON AMIGOS</a></div>
-    <div class="hero-stats"><div><strong>12+</strong><small>JUEGOS PROPIOS</small></div><div><strong>ONLINE</strong><small>JUEGOS EXTERNOS</small></div><div><strong>0</strong><small>DESCARGAS</small></div></div>
+    <div class="hero-stats"><div><strong>100+</strong><small>JUEGOS POR DESCUBRIR</small></div><div><strong>HTML5</strong><small>EN TU NAVEGADOR</small></div><div><strong>0</strong><small>DESCARGAS</small></div></div>
   </div>
   <div class="hero-visual" aria-label="Ilustración arcade">
     <div class="visual-glow"></div><div class="arcade-screen"><div class="screen-top"><span>PLAYNOX ARCADE</span><span>● LIVE</span></div><div class="pixel-title">INSERT<br><em>FUN</em></div><div class="pixel-stars">✦　✧　✦</div><div class="screen-bottom">PRESS START TO PLAY</div></div>
@@ -41,16 +41,16 @@
 </section>
 
 <section class="section" id="multijugador">
-  <div class="section-heading"><div><span class="eyebrow">CONÉCTATE Y COMPITE</span><h2>La diversión es mejor <span>en equipo.</span></h2><p>Salas, partidas online y juegos para retar a tus amigos.</p></div><a class="text-link" href="#catalogo">VER TODOS LOS JUEGOS ↗</a></div>
+  <div class="section-heading"><div><span class="eyebrow">CONÉCTATE Y COMPITE</span><h2>La diversión es mejor <span>en equipo.</span></h2><p>Juegos multijugador del catálogo GameMonetize para jugar con otras personas.</p></div><a class="text-link" href="#catalogo">VER TODOS LOS JUEGOS ↗</a></div>
   <div class="party-grid" id="party-grid"></div>
 </section>
 
 <section class="section catalog-section" id="catalogo">
-  <div class="section-heading"><div><span class="eyebrow">DESCUBRE TU SIGUIENTE VICIO</span><h2>Explora el catálogo</h2><p>Juegos propios y experiencias de plataformas de navegador.</p></div><span class="catalog-count" id="count">0 JUEGOS</span></div>
+  <div class="section-heading"><div><span class="eyebrow">DESCUBRE TU SIGUIENTE VICIO</span><h2>Explora el catálogo</h2><p>Portadas originales, categorías y juegos que puedes abrir aquí mismo.</p></div><span class="catalog-count" id="count">0 JUEGOS</span></div>
   <div class="filters" id="filters">
-    <button class="active" data-cat="Todos">Todos</button><button data-cat="Multijugador">Multijugador</button><button data-cat="Arcade">Arcade</button><button data-cat="Casuales">Casuales</button><button data-cat="Puzzle">Puzzle</button><button data-cat="Propios">Playnox Originals</button>
+    <button class="active" data-cat="Todos">Todos</button><button data-cat="Multijugador">Multijugador</button><button data-cat="Acción">Acción</button><button data-cat="Carreras">Carreras</button><button data-cat="Deportes">Deportes</button><button data-cat="Puzzle">Puzzle</button><button data-cat="Casuales">Casuales</button><button data-cat="Propios">Playnox Originals</button>
   </div>
-  <div class="game-grid" id="grid"></div>
+  <div class="game-grid" id="grid"></div><div class="load-more-wrap"><button class="btn-primary" id="load-more" type="button">CARGAR MÁS JUEGOS <b>＋</b></button></div><p class="catalog-status" id="catalog-status">Conectando con el catálogo de juegos…</p>
   <div class="empty-state" id="empty" hidden>No encontramos juegos con esa búsqueda. Prueba con otro nombre.</div>
 </section>
 
@@ -62,12 +62,12 @@
 
 <section class="section originals" id="propios">
   <div class="section-heading"><div><span class="eyebrow">EXCLUSIVOS DE LA CASA</span><h2>Playnox <span>Originals</span></h2><p>Minijuegos que se ejecutan directamente dentro de esta página.</p></div><span class="original-badge">HECHOS PARA JUGAR</span></div>
-  <div class="original-strip"><div class="original-symbol">⌁</div><div><b>Tu partida empieza aquí.</b><p>Snake, 2048, Memoria, Bloques y más. Sin instalar nada.</p></div><a href="#catalogo" class="text-link">VER JUEGOS ↗</a></div>
+  <div class="original-strip"><div class="original-symbol">⌁</div><div><b>Tu partida empieza aquí.</b><p>Los minijuegos originales de Playnox siguen disponibles junto al nuevo catálogo.</p></div><a href="#catalogo" class="text-link">VER JUEGOS ↗</a></div>
 </section>
 </main>
 
 <footer><a class="brand" href="#"><span class="brand-mark">P</span><span>playnox<span class="brand-dot">.</span></span></a><span>© 2026 Playnox · Juega a tu manera.</span><div><a href="#catalogo">Catálogo</a><a href="#multijugador">Comunidad</a></div></footer>
 
-<div class="modal" id="modal" aria-hidden="true"><div class="game-panel"><div class="game-top"><div><span class="eyebrow">PLAYNOX ORIGINALS</span><h2 id="game-title">Juego</h2></div><button id="close" class="close" aria-label="Cerrar">✕</button></div><div id="game-area"></div><p class="tip" id="tip"></p></div></div>
+<div class="modal" id="modal" aria-hidden="true"><div class="game-panel"><div class="game-top"><div><span class="eyebrow" id="modal-label">PLAYNOX ORIGINALS</span><h2 id="game-title">Juego</h2></div><button id="close" class="close" aria-label="Cerrar">✕</button></div><div id="game-area"></div><p class="tip" id="tip"></p></div></div>
 <script src="games.js"></script><script src="app.js"></script>
 </body></html>
